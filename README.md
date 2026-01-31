@@ -15,4 +15,4 @@ Navidoc is a secure, ML-powered web platform that alerts citizens to government-
 2. See `/frontend` and `/backend` for setup (to be added).
 
 ## Contact
-harinim.ece2023@citchennai.net
+jeevasreet.ece2023@citchennai.net
